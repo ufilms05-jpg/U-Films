@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>U-FILMS Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-page="content" class="dashboard-body">
+  <header class="dashboard-top">
+    <div class="container dash-nav">
+      <a class="logo" href="dashboard.html">U-FILMS</a>
+      <nav class="dash-links">
+        <a href="#" data-scroll="home">Home</a>
+        <a href="#" data-scroll="series">Series</a>
+        <a href="#" data-scroll="movies">Movies</a>
+        <a href="#" data-scroll="new">New</a>
+        <a href="#" data-scroll="mylist">My List</a>
+      </nav>
+      <div class="dash-actions">
+        <button class="nav-btn icon-only" data-search-btn title="Search"><i class="bi bi-search"></i></button>
+        <button class="nav-btn" data-notice-btn><i class="bi bi-bell"></i></button>
+        <button class="nav-btn account-btn" data-profile-btn title="Account">
+          <i class="bi bi-person-circle"></i>
+          <span data-user-email-top>Account</span>
+        </button>
+        <button class="btn btn-red" data-signout>Sign out</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="dash-hero" data-watch-featured data-title="Skyline Protocol" data-poster="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=900">
+    <div class="container hero-inner">
+      <p class="hero-kicker">U-FILMS ORIGINAL</p>
+      <h1>Skyline Protocol</h1>
+      <p class="hero-copy">A citywide conspiracy, impossible missions, and one final chance to expose the truth.</p>
+      <div class="featured-buttons">
+        <button class="btn-play"><i class="bi bi-play-fill"></i> Play</button>
+        <button class="btn-mylist"><i class="bi bi-plus-lg"></i> My List</button>
+        <button class="btn-info"><i class="bi bi-info-circle"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <main class="dash-main">
+    <div class="container-fluid rows-shell">
+    <section id="movies" class="dash-row">
+      <div class="row-head"><h2>Popular Now</h2><a href="#">See all</a></div>
+      <div class="row-wrap">
+        <button class="row-arrow left" data-row-left="Popular"><i class="bi bi-chevron-left"></i></button>
+        <div class="row-track" data-row="Popular"></div>
+        <button class="row-arrow right" data-row-right="Popular"><i class="bi bi-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <section id="series" class="dash-row">
+      <div class="row-head"><h2>Action</h2><a href="#">See all</a></div>
+      <div class="row-wrap">
+        <button class="row-arrow left" data-row-left="Action"><i class="bi bi-chevron-left"></i></button>
+        <div class="row-track" data-row="Action"></div>
+        <button class="row-arrow right" data-row-right="Action"><i class="bi bi-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <section class="dash-row">
+      <div class="row-head"><h2>Drama</h2><a href="#">See all</a></div>
+      <div class="row-wrap">
+        <button class="row-arrow left" data-row-left="Drama"><i class="bi bi-chevron-left"></i></button>
+        <div class="row-track" data-row="Drama"></div>
+        <button class="row-arrow right" data-row-right="Drama"><i class="bi bi-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <section id="new" class="dash-row">
+      <div class="row-head"><h2>Sci-Fi</h2><a href="#">See all</a></div>
+      <div class="row-wrap">
+        <button class="row-arrow left" data-row-left="Sci-Fi"><i class="bi bi-chevron-left"></i></button>
+        <div class="row-track" data-row="Sci-Fi"></div>
+        <button class="row-arrow right" data-row-right="Sci-Fi"><i class="bi bi-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <section class="dash-row">
+      <div class="row-head"><h2>Documentary</h2><a href="#">See all</a></div>
+      <div class="row-wrap">
+        <button class="row-arrow left" data-row-left="Documentary"><i class="bi bi-chevron-left"></i></button>
+        <div class="row-track" data-row="Documentary"></div>
+        <button class="row-arrow right" data-row-right="Documentary"><i class="bi bi-chevron-right"></i></button>
+      </div>
+    </section>
+
+    <section id="mylist" class="dash-row">
+      <div class="row-head"><h2>My List</h2><a href="#">See all</a></div>
+      <div class="row-wrap">
+        <button class="row-arrow left" data-row-left="My List"><i class="bi bi-chevron-left"></i></button>
+        <div class="row-track" data-row="My List"></div>
+        <button class="row-arrow right" data-row-right="My List"><i class="bi bi-chevron-right"></i></button>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <section class="search-overlay hidden" data-search-overlay>
+    <div class="search-panel">
+      <div class="search-head">
+        <h3>Search</h3>
+        <button class="nav-btn icon-only" data-search-close><i class="bi bi-x-lg"></i></button>
+      </div>
+      <input type="text" placeholder="Search movies or categories..." data-search-input-modal>
+      <div class="search-suggestions">
+        <button class="mini-btn" data-suggest="Popular">Popular</button>
+        <button class="mini-btn" data-suggest="Action">Action</button>
+        <button class="mini-btn" data-suggest="Drama">Drama</button>
+        <button class="mini-btn" data-suggest="Sci-Fi">Sci-Fi</button>
+        <button class="mini-btn" data-suggest="Documentary">Documentary</button>
+      </div>
+      <div class="search-results-grid" data-search-results></div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>

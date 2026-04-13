@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>U-FILMS - Home</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-page="home">
+  <header class="container topbar">
+    <a class="logo" href="home.html">U-FILMS</a>
+    <a class="btn btn-red" href="login.html">Sign In</a>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Unlimited movies, TV shows, and more</h1>
+      <p>Starts at P169. Cancel anytime.</p>
+      <p>Ready to watch? Enter your email to create or restart your membership.</p>
+      <form class="email-form" data-auth-form="register">
+        <input type="email" placeholder="Email address" required>
+        <button class="btn btn-red" type="submit">Get Started</button>
+        <div class="muted" data-msg></div>
+      </form>
+    </div>
+  </section>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</html>

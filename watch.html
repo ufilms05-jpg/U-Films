@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watch - U-FILMS</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-page="watch" class="watch-page">
+  <header class="watch-top">
+    <button class="go-back-btn" onclick="window.location.href='dashboard.html'"><i class="bi bi-chevron-left"></i> Back</button>
+    <h1 data-watch-title>Now Playing</h1>
+  </header>
+
+  <main class="container">
+    <section class="player-shell" data-player-shell>
+      <div class="player-frame">
+        <div class="watermark-overlay" data-watermark-overlay>
+          <span data-watermark-text>U-FILMS</span>
+        </div>
+        <video class="watch-video" data-watch-video controls poster="https://images.unsplash.com/photo-1489599099827-2e6bad219ff7?w=900">
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <section class="watch-layout">
+      <article class="watch-main">
+        <div class="featured-buttons">
+          <button class="btn-play" data-play-main><i class="bi bi-play-fill"></i> Continue Watching</button>
+          <button class="btn-mylist"><i class="bi bi-plus-lg"></i> My List</button>
+          <button class="btn-info"><i class="bi bi-info-circle"></i></button>
+        </div>
+        <div class="tags">
+          <span class="tag">Trending</span>
+          <span class="tag">New Release</span>
+          <span class="tag">Award Winner</span>
+        </div>
+        <h2>About</h2>
+        <p data-watch-description>A thrilling adventure following a group of explorers on their quest to discover ancient mysteries hidden deep in uncharted territories.</p>
+        <div class="info-row"><span class="info-label">Genre:</span><span class="info-value" data-watch-genre>Action, Adventure, Drama</span></div>
+        <div class="info-row"><span class="info-label">Director:</span><span class="info-value">U-FILMS Studio</span></div>
+        <div class="info-row"><span class="info-label">Cast:</span><span class="info-value">Featured U-FILMS Cast</span></div>
+      </article>
+
+      <aside class="watch-side">
+        <h3>More Like This</h3>
+        <div class="similar-grid" data-similar-grid></div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>

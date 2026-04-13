@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>U-FILMS - Login</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <main class="panel stack">
+    <a class="logo" href="home.html">U-FILMS</a>
+    <h2>Sign in with email</h2>
+    <p class="muted">No password needed. We will send a secure sign-in link.</p>
+    <form class="stack" data-auth-form="login">
+      <input type="email" placeholder="Email address" required>
+      <button class="btn btn-red" type="submit">Send Sign-In Link</button>
+      <div class="muted" data-msg></div>
+    </form>
+    <a href="home.html" class="muted">New to U-FILMS? Start here.</a>
+  </main>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</html>

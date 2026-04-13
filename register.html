@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>U-FILMS - Register</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <main class="panel stack">
+    <a class="logo" href="home.html">U-FILMS</a>
+    <h2>Create account with email</h2>
+    <p class="muted">We only use email sign-in links, just like Netflix step flow.</p>
+    <form class="stack" data-auth-form="register">
+      <input type="email" placeholder="Email address" required>
+      <button class="btn btn-red" type="submit">Send Registration Link</button>
+      <div class="muted" data-msg></div>
+    </form>
+    <a href="login.html" class="muted">Already have an account? Sign in.</a>
+  </main>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</html>

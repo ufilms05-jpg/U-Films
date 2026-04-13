@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Step 2 - Choose plan</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-page="plan">
+  <main class="panel">
+    <p class="step">Step 2 of 3</p>
+    <h2>Choose the plan that's right for you</h2>
+    <div class="plans">
+      <article class="plan-card" data-plan="Mobile">
+        <h3>Mobile</h3>
+        <p class="muted">480p</p>
+        <p>P169 / month</p>
+      </article>
+      <article class="plan-card" data-plan="Basic">
+        <h3>Basic</h3>
+        <p class="muted">720p</p>
+        <p>P279 / month</p>
+      </article>
+      <article class="plan-card" data-plan="Standard">
+        <h3>Standard</h3>
+        <p class="muted">1080p</p>
+        <p>P449 / month</p>
+      </article>
+      <article class="plan-card" data-plan="Premium">
+        <h3>Premium</h3>
+        <p class="muted">4K + HDR</p>
+        <p>P619 / month</p>
+      </article>
+    </div>
+    <div class="stack" style="margin-top: 1rem;">
+      <button class="btn btn-red" data-plan-continue>Continue</button>
+      <div class="muted" data-msg></div>
+    </div>
+  </main>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</html>

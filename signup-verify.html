@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Step 1 - Check inbox</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body data-page="verify">
+  <main class="panel stack">
+    <p class="step">Step 1 of 3</p>
+    <h2>Check your inbox</h2>
+    <p>We sent a sign-up link to <strong data-pending-email>your email</strong>.</p>
+    <a class="btn btn-red" data-open-inbox href="#" target="_blank" rel="noreferrer">Open Email Inbox</a>
+    <button class="btn btn-dark" data-resend>Resend Link</button>
+    <div class="muted" data-msg></div>
+    <a href="login.html" class="muted">Use a different email</a>
+  </main>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+</html>
